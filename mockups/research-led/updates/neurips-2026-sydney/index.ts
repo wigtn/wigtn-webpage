@@ -26,9 +26,10 @@
  *   - TAE workshop title, Saturday 12 December, 8:00 to 17:00, rooms C2.2 and
  *     C2.3, and the organizers' names: the workshop's door sign (tae-door-sign
  *     photo) and its acceptance email.
- *   - 230 of 509 submissions: the TAE acceptance email of 23 September.
  *   - MDI, FIP, the gating rule and "4 of 6 promotions": the MDI poster itself
  *     (photographed in mdi-poster.jpg). The code URL is printed on the poster.
+ *   - The talk's three design choices: read off its closing slide
+ *     (talk-closing-slide.jpg). The speaker is not named.
  *   - Booth descriptions: each company's own website, checked 2026-12-16.
  *     UniPat AI and SoTALab publish little about themselves, so their lines
  *     are the least certain. What a booth was demoing (Qualcomm, Apple, IMC's
@@ -37,10 +38,14 @@
  * PHOTOS: all from the author's phone, prepped with the template's recipe
  * (Display P3 converted to sRGB, max 2000px, q82, metadata stripped).
  *   - mdi-poster.jpg: the author's face is covered with an emoji, at his
- *     request. Do not replace it with an uncovered original.
+ *     request, and his name badge is blurred. Do not replace it with an
+ *     uncovered original.
  *   - town-hall-christmas.jpg: cropped at the bottom so a child and another
  *     passer-by are out of frame.
- *   - booth-unipat-ai.jpg: another attendee's name badge is blurred.
+ *   - Name badges and badge QR codes are blurred wherever they could be
+ *     read: booth-unipat-ai.jpg (two), booth-google.jpg, booth-apple-mlx.jpg,
+ *     and a badge reflected in the window in poster-hall-rows.jpg. Check any
+ *     new photo for the same before adding it.
  *   - Other attendees appear in the hall, poster and booth photos. They are
  *     not named, and the booth section carries the no-endorsement line.
  *   - The cover (registration-banner) is not reused in the body.
@@ -58,7 +63,7 @@ import boothNvidia from "./booth-nvidia.jpg";
 import boothQualcomm from "./booth-qualcomm.jpg";
 import boothRunpod from "./booth-runpod.jpg";
 import boothSilverPavilion from "./booth-silver-pavilion.jpg";
-/* Another attendee's name badge is blurred in this one. */
+/* Other attendees' name badges are blurred in this one. */
 import boothUnipatAi from "./booth-unipat-ai.jpg";
 import darlingHarbourWreaths from "./darling-harbour-wreaths.jpg";
 import harbourBridgeNight from "./harbour-bridge-night.jpg";
@@ -166,7 +171,7 @@ export const neurips2026Sydney: Article = {
 
     { t: "h", text: "Poster day at TAE" },
     p(
-      "My poster was on Saturday, December 12, at the TAE workshop, \"Can We Trust AI Evaluation? Robustness, Causality, and Risk in Modern AI Assessment.\" It ran all day, from 8:00 to 17:00, in rooms C2.2 and C2.3. The workshop accepted 230 of 509 submissions this year. Its poster room was much smaller than the main hall.",
+      "My poster was on Saturday, December 12, at the TAE workshop, \"Can We Trust AI Evaluation? Robustness, Causality, and Risk in Modern AI Assessment.\" It ran all day, from 8:00 to 17:00, in rooms C2.2 and C2.3. Its poster room was much smaller than the main hall.",
     ),
     {
       t: "gallery",
@@ -213,7 +218,7 @@ export const neurips2026Sydney: Article = {
 
     { t: "h", text: "A talk on what needs re-evaluation" },
     p(
-      "One talk asked a question close to my own poster: when one part of an AI system changes, which part has to be evaluated again? Its closing slide answered with three design questions: what carries forward, what can wait, and what needs testing.",
+      "One talk asked a question close to my own poster: when one part of an AI system changes, which part has to be evaluated again? Its closing slide answered with three design questions: what carries forward, what can wait, and what needs testing. For each, it proposed a design choice: give reusable components versioned interfaces, put a release gate before any irreversible action, and capture intermediate outputs so they can be replayed while changing one component at a time.",
     ),
     {
       t: "gallery",
