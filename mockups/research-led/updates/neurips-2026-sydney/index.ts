@@ -20,9 +20,10 @@
  *   - Dates in Sydney (5 to 14 December) and the side events (Welcome
  *     Reception 7 Dec, Korea AI Lunch 8 Dec, Workshop Reception 11 Dec): the
  *     author's calendar. The post does not claim he attended the side events.
- *   - The scale, the nightly sponsor events, the trading-firm booths and the
- *     Korean attendees: the author's own account, in his team meeting notes of
- *     14 December. These are impressions, worded as impressions.
+ *   - The scale, the nightly sponsor events and the trading-firm booths: the
+ *     author's own account, in his team meeting notes of 14 December. These
+ *     are impressions, worded as impressions.
+ *   - How popular RSI felt: the author's own words, 18 December.
  *   - TAE workshop title, Saturday 12 December, 8:00 to 17:00, rooms C2.2 and
  *     C2.3, and the organizers' names: the workshop's door sign (tae-door-sign
  *     photo) and its acceptance email.
@@ -141,7 +142,7 @@ export const neurips2026Sydney: Article = {
       "The first thing that hit me was scale. The diamond, platinum and gold sponsor booths were enormous, and there was a company-hosted networking event every single evening.",
     ),
     p(
-      "The session and poster halls were on the same scale. Many attendees came from the top universities in the US. Among Asian attendees, it looked to me like Koreans were the second largest group after Chinese attendees, and a lot of graduate students were there with their labs covering the trip. You could feel how much energy people are putting into AI right now.",
+      "The session and poster halls were on the same scale. Many attendees came from the top universities in the US, and a lot of graduate students were there with their labs covering the trip. You could feel how much energy people are putting into AI right now. I also came away with a real sense of how popular recursive self-improvement (RSI) has become.",
     ),
     {
       t: "gallery",
