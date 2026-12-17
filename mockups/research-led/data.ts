@@ -42,6 +42,8 @@ import iwsltTalk from "./updates/acl-2026-san-diego/iwslt-talk.jpg";
 import { OBA_WEEKENDTHON_COVER, obaWeekendthonTop6 } from "./updates/oba-weekendthon-top6";
 import { obaWeekendthon2026Top6 } from "./updates/oba-weekendthon-2026-top6";
 import { rcpsEmnlp2026 } from "./updates/rcps-emnlp-2026";
+import { mdiNeurips2026 } from "./updates/mdi-neurips-2026";
+import { NEURIPS_2026_COVER, neurips2026Sydney } from "./updates/neurips-2026-sydney";
 import { SNOWFLAKE_2026_COVER, snowflakeKorea2026 } from "./updates/snowflake-korea-2026";
 import { TRAE_SEOUL_COVER, traeSeoulGrandPrize } from "./updates/trae-seoul-grand-prize";
 import { snowflakeKorea2026TechTrack } from "./updates/snowflake-korea-2026-tech-track";
@@ -681,6 +683,7 @@ export const ARTICLES: Article[] = [
    * carries its words on /story and links both its page and the story. A
    * notice with no story to pair with has nowhere to land; see the comment
    * above NEWSROOM_FEED's replacement below. */
+  mdiNeurips2026, // 2026.12.12, announcement
   rcpsEmnlp2026, // 2026.10.25, announcement
   wigvoAcl2026, // 2026.07, announcement
   /* One post per contest, on the date that contest was. They were a single
@@ -703,6 +706,7 @@ export const ARTICLES: Article[] = [
    * channel: "story": rendered at /story/<slug>, kept out of NEWSROOM_FEED
    * by the channel filter. Each pairs with a /story row through STORIES
    * below. */
+  neurips2026Sydney, // 2026.12.18, trip report
   emnlp2026Virtual, // 2026.10.25, virtual talk
   acl2026SanDiego, // 2026.07.16, trip report
   obaWeekendthonTop6, // 2026.05.31, hackathon
@@ -749,6 +753,7 @@ export const BLOG_FEED = ARTICLES.filter(
  * the trip report: the acceptance is the notice, the trip is the story. */
 export type Story = { article: Article; cover: StaticImageData; storySlug: string };
 export const STORIES: Story[] = [
+  { article: mdiNeurips2026, cover: NEURIPS_2026_COVER, storySlug: "neurips-2026-sydney" },
   { article: rcpsEmnlp2026, cover: EMNLP_2026_COVER, storySlug: "emnlp-2026-virtual" },
   { article: wigvoAcl2026, cover: ACL_2026_COVER, storySlug: "acl-2026-san-diego" },
   { article: obaWeekendthon2026Top6, cover: OBA_WEEKENDTHON_COVER, storySlug: "oba-weekendthon-top6" },
