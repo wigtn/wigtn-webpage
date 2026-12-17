@@ -158,8 +158,8 @@ export const neurips2026Sydney: Article = {
         },
         {
           src: posterMitRexlab.src,
-          alt: "Attendees gathered around a poster from MIT's REXLab in the main hall.",
-          caption: "A crowd around a poster from MIT's REXLab.",
+          alt: "Two attendees at a poster from MIT's REXLab in the main hall.",
+          caption: "A conversation at a poster from MIT's REXLab.",
         },
         {
           src: posterEpflStanford.src,
@@ -226,7 +226,7 @@ export const neurips2026Sydney: Article = {
         {
           src: talkLiveCaptions.src,
           alt: "A speaker at a lectern in a large session room, with live captions running under the projected slide.",
-          caption: "Live captions ran under every slide.",
+          caption: "Live captions ran under the slides.",
           aspect: "16/9",
         },
         {
@@ -323,7 +323,7 @@ export const neurips2026Sydney: Article = {
         {
           src: boothGoogleAuthorsScreen.src,
           alt: "A tall screen at the Google booth showing a demo and the original authors of the paper behind it.",
-          caption: "Back at Google, each demo screen named the authors of the paper behind it.",
+          caption: "Back at Google, a demo screen named the authors of the paper behind it.",
           aspect: "3/4",
         },
       ],
@@ -372,7 +372,7 @@ export const neurips2026Sydney: Article = {
         {
           src: operaHouseNight.src,
           alt: "The Sydney Opera House at night, with people on the waterfront below.",
-          caption: "The Opera House, a few minutes' walk away.",
+          caption: "The Opera House at night.",
         },
       ],
     },
